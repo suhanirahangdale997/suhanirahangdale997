@@ -18,7 +18,6 @@ I enjoy transforming ideas into practical projects, exploring data-driven soluti
 - 🤖 Interested in Artificial Intelligence and Machine Learning
 - 💡 Developing real-world projects through hands-on practice
 - 🌱 Always learning and exploring new technologies
-- 🎯 Aspiring to build a career in Data Science
 
 ---
 
@@ -30,8 +29,7 @@ Python | SQL
 
 Libraries & Frameworks
 
-NumPy | Pandas | Matplotlib | Seaborn | Scikit-learn
-
+NumPy | Pandas | Matplotlib | 
 Tools & Platforms
 
 VS Code | Jupyter Notebook | Google Colab | Git | GitHub
@@ -60,9 +58,14 @@ A beginner-friendly calculator built using Python.
 
 A Python application to add, search, update and manage contacts.
 
-📈 Smart Data Analytics Dashboard
+💡Pandas-Numpy-student-Data-Analysis
 
-An ongoing project focused on interactive data analysis and visualization.
+A beginner friendly Data Science project using python,pandas,Numpy.
+
+🛑 Python Practice 
+
+To perform Python task 
+
 
 ---
 
