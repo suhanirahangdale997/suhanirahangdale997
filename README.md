@@ -2,7 +2,7 @@ Hello I'm Suhani Rahangdale 👋
 
 B.Tech CSE (Artificial Intelligence & Machine Learning) Student
 
-💻 Aspiring Data Analyst | Python Developer | AI & Data Science Enthusiast
+💻 Aspiring Data Analyst |Exploring with Data Science|Python Developer | AI & Data Science Enthusiast
 
 I'm a B.Tech student specializing in Artificial Intelligence & Machine Learning, passionate about Data Science, Data Analytics, Python programming and emerging technologies.
 
